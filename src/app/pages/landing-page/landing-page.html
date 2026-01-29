@@ -1,0 +1,38 @@
+<div class="row vh-100 my-5">
+<div class="col-4"></div>
+<div class="col-4" style="margin-top: 200px;">
+
+<h1>Angular Introduction</h1>
+<h4>
+{{dataBinding}}
+</h4>
+<h5>
+{{version}}
+</h5>
+<img [src]="imageURL" width="100px" height="60px">
+
+<!-- *event binding HTML to TS -->
+@if(isStatus){
+    <a style="text-align: center;" href="login">
+<button (click)="btnclick()" type="button" class="btn btn-warning btn-rounded" data-mdb-ripple-init>Get Start</button>
+    </a>
+}
+    @else {
+        <h1>Error</h1>
+    }
+
+<br>
+<!-- *event binding using $event (html to ts) -->
+<input (change)="getDetails($event)" type="text">
+<br>
+<!-- *template reference using variale -->
+<input class="text"  #inpuData (change)="getName(inpuData)" >>
+@for(item of todos;track $index){
+    <h1>{{item.title}}</h1>
+    <h3>{{item.completed}}</h3>
+}
+</div>
+
+<div class="col-4"></div>
+</div>
+

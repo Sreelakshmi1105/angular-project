@@ -1,0 +1,37 @@
+<div class="bg-success bg-opacity-10 py-4">
+  <h1 class="text-danger text-center fw-bold">Login</h1>
+</div>
+
+<div class="row vh-100 justify-content-center align-items-center bg-light">
+  <div class="col-4"></div>
+
+  <div class="col-4 p-4 border rounded-4 shadow bg-white">
+
+    <input
+      [(ngModel)]="email"
+      placeholder="Username"
+      type="text"
+      class="form-control form-control-lg mt-3 border-success"
+    />
+
+    <input
+      [(ngModel)]="password"
+      placeholder="Password"
+      type="password"
+      class="form-control form-control-lg mt-3 border-success"
+    />
+
+    <div class="d-grid mt-4">
+      <button
+        (click)="login()"
+        type="button"
+        class="btn btn-danger btn-lg"
+      >
+        Login
+      </button>
+    </div>
+
+  </div>
+
+  <div class="col-4"></div>
+</div>

@@ -1,0 +1,20 @@
+
+<div>
+<h1 class="text-success text-center">Register</h1>
+</div>
+
+<div class="row vh-100">
+  <div class="col-4">
+  </div>
+  <div class="col-4">
+    <!-- * 2 way data binding -->
+    <input  [(ngModel)]="user.username" placeholder="username" type="text" id="form12" class="form-control mt-5  border border-dark" />
+    <input [(ngModel)]="user.email" placeholder="email" type="email" id="form12" class="form-control mt-2  border border border-dark" />
+    <input [(ngModel)]="user.password" placeholder="paassword" type="password" id="form12" class="form-control mt-2  border border-dark" />
+<button (click)="register()"  type="button" class="btn btn-outline-success text-center mt-3" data-mdb-ripple-init data-mdb-ripple-color="dark">register</button>
+
+  </div>
+  <div class="col-4">
+  </div>
+</div>
+
